@@ -405,6 +405,30 @@
         v.clack(0.045, 1700, 0.45);
       },
     },
+    magout: { // the catch, and the magazine sliding out
+      level: 0.8, vary: 0.05, max: 2, gap: 0.05, priority: 2,
+      build(v) { v.clack(0, 2100, 0.75); v.noise({ at: 0.025, dur: 0.13, freq: 2600, to: 1200, q: 1.4, gain: 0.24, attack: 0.02 }); v.clack(0.15, 900, 0.35); },
+    },
+    magin: { // pushed home with the palm
+      level: 0.9, vary: 0.05, max: 2, gap: 0.05, priority: 2,
+      build(v) { v.noise({ dur: 0.09, freq: 1300, to: 2300, q: 1.3, gain: 0.25, attack: 0.03 }); v.clack(0.085, 1250, 1); v.clack(0.1, 2700, 0.5); v.tone({ at: 0.085, dur: 0.08, freq: 180, to: 80, gain: 0.7 }); },
+    },
+    rack: { // a slide running forward
+      level: 0.9, vary: 0.04, max: 2, gap: 0.05, priority: 2,
+      build(v) { v.noise({ dur: 0.05, freq: 2000, to: 3400, q: 1.6, gain: 0.35, attack: 0.02 }); v.clack(0.05, 2500, 1.1); v.clack(0.066, 1300, 0.6); v.tone({ at: 0.05, dur: 0.05, freq: 260, to: 120, gain: 0.4 }); },
+    },
+    bolt: { // the bolt catch of a rifle, heavier
+      level: 1, vary: 0.04, max: 2, gap: 0.05, priority: 2,
+      build(v) { v.clack(0, 1500, 0.6); v.noise({ at: 0.02, dur: 0.05, freq: 1700, to: 2900, q: 1.4, gain: 0.35, attack: 0.02 }); v.clack(0.07, 1900, 1.2); v.tone({ at: 0.07, dur: 0.09, freq: 210, to: 85, gain: 0.7 }); },
+    },
+    cloth: { level: 0.5, vary: 0.15, max: 2, gap: 0.1, priority: 0, build(v) { v.noise({ dur: 0.16, freq: 900, to: 500, q: 0.7, gain: 0.35, attack: 0.05 }); } },
+    case: { // brass on a floor
+      level: 0.4, vary: 0.2, max: 4, gap: 0.03, priority: 0,
+      build(v) { v.tone({ dur: 0.05, wave: 'triangle', freq: 5200, to: 4700, gain: 0.5 }); v.tone({ at: 0.045, dur: 0.04, wave: 'triangle', freq: 6100, to: 5600, gain: 0.28 }); v.noise({ dur: 0.02, freq: 5200, q: 2, gain: 0.25 }); },
+    },
+    hitmark: { level: 0.6, vary: 0.05, max: 3, gap: 0.03, priority: 1, build(v) { v.noise({ dur: 0.022, freq: 3300, q: 3, gain: 0.9 }); v.tone({ dur: 0.03, wave: 'triangle', freq: 1450, to: 900, gain: 0.45 }); } },
+    hithead: { level: 0.7, vary: 0.04, max: 3, gap: 0.03, priority: 1, build(v) { v.noise({ dur: 0.02, freq: 4600, q: 4, gain: 0.8 }); v.tone({ dur: 0.07, wave: 'triangle', freq: 2350, to: 2100, gain: 0.5 }); } },
+    hitkill: { level: 0.8, vary: 0.03, max: 2, gap: 0.03, priority: 1, build(v) { v.noise({ dur: 0.025, freq: 2600, q: 2.5, gain: 0.9 }); v.tone({ dur: 0.09, freq: 190, to: 95, gain: 0.8 }); v.noise({ at: 0.05, dur: 0.025, freq: 3600, q: 3, gain: 0.5 }); } },
     reload: {
       level: 0.75, vary: 0.04, max: 2, gap: 0.05, priority: 2,
       build(v) {

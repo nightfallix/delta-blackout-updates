@@ -66,11 +66,11 @@ const Tactics = C => {
 
   // ---------- Hands: takedown, first aid ----------
   function strike() {
-    const me = C.me; if (me.down || me.hitCool > 0 || me.swap > 0 || me.heal > 0 || me.drone) return; me.hitCool = .75; me.punch = 1; me.reload = 0; dir.set(-Math.sin(me.yaw), 0, -Math.cos(me.yaw)); let z = null, best = 1.95;
+    const me = C.me; if (me.down || me.hitCool > 0 || me.swap > 0 || me.heal > 0 || me.drone) return; me.hitCool = .75; me.punch = 1; C.stopReload(); dir.set(-Math.sin(me.yaw), 0, -Math.cos(me.yaw)); let z = null, best = 1.95;
     for (const q of C.foes) { if (q.dead || q.yield) continue; const x = q.p.x - me.p.x, y = q.p.z - me.p.z, d = Math.hypot(x, y); if (d < best && (x * dir.x + y * dir.z) / (d || 1) > .55 && World.sees(cam.position, chest(q))) { best = d; z = q; } }
     Sfx.play('step', { vol: .7 }); if (!z) return; const back = (Math.sin(z.a) * (z.p.x - me.p.x) + Math.cos(z.a) * (z.p.z - me.p.z)) / (best || 1) > .25, quiet = !z.alert && back; if (quiet) { C.S.quiet = (C.S.quiet || 0) + 1; C.say('Silent takedown', '', 1.4); } Sfx.play('hit', { vol: 1 }); puff(chest(z).clone(), '#4a0f0c', .08, .3, V(0, .3, 0), 2, .5); C.damage(z, quiet || z.stun > 0 ? 999 : 58, V(z.p.x - me.p.x, 0, z.p.z - me.p.z).normalize());
   }
-  function aid() { const me = C.me; if (me.down || me.heal > 0 || me.swap > 0 || me.drone) return; if (me.kit.med < 1) { Sfx.play('empty', {}); return C.say('No first aid left', '', 1.6); } if (me.hp > 95) return C.say('You are not hurt', '', 1.6); me.heal = 2.4; me.reload = 0; C.say('Bandaging', 'Stand still', 2.2); Sfx.play('reload', { vol: .5 }); }
+  function aid() { const me = C.me; if (me.down || me.heal > 0 || me.swap > 0 || me.drone) return; if (me.kit.med < 1) { Sfx.play('empty', {}); return C.say('No first aid left', '', 1.6); } if (me.hp > 95) return C.say('You are not hurt', '', 1.6); me.heal = 2.4; C.stopReload(); C.say('Bandaging', 'Stand still', 2.2); Sfx.play('reload', { vol: .5 }); }
   // How far wounds close by themselves
   const heals = () => ({ easy: 100, normal: 60, hard: 40, real: 0 })[opt.level];
 

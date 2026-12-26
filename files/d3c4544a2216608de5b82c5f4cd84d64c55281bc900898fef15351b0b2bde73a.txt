@@ -8,7 +8,7 @@ People and movement (ops, hood, jumper, owen, nadia, arms, captain, trooper, sco
     reyes.glb: the suit m020_* is Professions/Business_Male_03, the head m004_* is Adults/Male_Adult_03. Hair made grey, hands matched to the face
 
 All of these are CC0 (free for any use, no credit needed):
-  props/*.glb, gun_pistol.glb, pistol_*.jpg, tex_*.jpg, tex4_*.jpg: Poly Haven, polyhaven.com
+  props/*.glb, tex_*.jpg, tex4_*.jpg: Poly Haven, polyhaven.com
   city_crumb_*.jpg, city_tiles_*.jpg, city_pave_*.jpg, city_pale_*.jpg: Poly Haven (rough_plaster_broken, roof_tiles_14, pavement_03, brick_wall_09), polyhaven.com
   Office furniture in props/, with fewer triangles and smaller pictures, Poly Haven, CC0:
     modern_arm_chair_01.glb: Vibrant Nordic, https://polyhaven.com/a/modern_arm_chair_01
@@ -22,7 +22,6 @@ All of these are CC0 (free for any use, no credit needed):
     drawer_cabinet.glb: Ulan Cabanilla, https://polyhaven.com/a/drawer_cabinet
     modern_wooden_cabinet.glb: Patrik Pangerl, https://polyhaven.com/a/modern_wooden_cabinet
     modern_ceiling_lamp_01.glb: James Ray Cock, https://polyhaven.com/a/modern_ceiling_lamp_01
-  gun_m4.glb, m4_*.jpg: opengameart.org/content/m4a1-assault-rifle
   gun_ak.glb, ak_*.jpg, ammo_*.jpg: Loafbrr, opengameart.org/content/ak
   cars.json: opengameart.org/content/low-poly-car-3d
 They were made smaller or recoloured for the game. Flags, unit patches and name tapes on the uniforms were painted over.
@@ -34,3 +33,4 @@ Russian, Mira: Larynx voice "hajdurova" (GlowTTS), same source, dataset and lice
 Russian vocoder: HiFi-GAN "universal", (c) 2020 Jungil Kong, MIT, https://github.com/jik876/hifi-gan ; trained on LibriTTS (CC BY 4.0), VCTK (CC BY 4.0) and LJSpeech (public domain).
 English, Captain Hale and Mira: Piper voice "en_US-libritts-high" (speakers 90 and 192), https://github.com/rhasspy/piper ; trained from scratch on LibriTTS, CC BY 4.0, https://www.openslr.org/60/ (H. Zen et al.). Generated with sherpa-onnx (Apache 2.0), https://github.com/k2-fsa/sherpa-onnx
 All lines are computer-generated speech, changed afterwards (pitch, radio effect). CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+The player's pistol, rifle and everything that goes on them (made_*.glb) were modelled in Blender for this game: tools/blender.
