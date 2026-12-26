@@ -1,0 +1,36 @@
+Where the things in this folder come from
+
+People and movement (ops, hood, jumper, owen, nadia, arms, captain, trooper, scout .glb with their textures, moves.json):
+  Microsoft Rocketbox Avatar Library, MIT licence, see LICENSE.txt
+  Office people, from https://github.com/microsoft/Microsoft-Rocketbox (Assets/Avatars), MIT licence, Microsoft:
+    amira.glb, f014_*: Professions/Business_Female_01. Hair darkened, hair band made black
+    leon.glb, m025_*: Professions/Business_Male_06
+    reyes.glb: the suit m020_* is Professions/Business_Male_03, the head m004_* is Adults/Male_Adult_03. Hair made grey, hands matched to the face
+
+All of these are CC0 (free for any use, no credit needed):
+  props/*.glb, gun_pistol.glb, pistol_*.jpg, tex_*.jpg, tex4_*.jpg: Poly Haven, polyhaven.com
+  city_crumb_*.jpg, city_tiles_*.jpg, city_pave_*.jpg, city_pale_*.jpg: Poly Haven (rough_plaster_broken, roof_tiles_14, pavement_03, brick_wall_09), polyhaven.com
+  Office furniture in props/, with fewer triangles and smaller pictures, Poly Haven, CC0:
+    modern_arm_chair_01.glb: Vibrant Nordic, https://polyhaven.com/a/modern_arm_chair_01
+    mid_century_lounge_chair.glb: Kuutti Siitonen, https://polyhaven.com/a/mid_century_lounge_chair
+    modern_coffee_table_01.glb: Amin, https://polyhaven.com/a/modern_coffee_table_01
+    projector_screen.glb: PeterM, https://polyhaven.com/a/projector_screen
+    potted_plant_02.glb: Rico Cilliers, https://polyhaven.com/a/potted_plant_02
+    pachira_aquatica_01.glb: Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/pachira_aquatica_01
+    potted_plant_04.glb: James Ray Cock, https://polyhaven.com/a/potted_plant_04
+    desk_lamp_arm_01.glb: Yann Kervran, Kuutti Siitonen, https://polyhaven.com/a/desk_lamp_arm_01
+    drawer_cabinet.glb: Ulan Cabanilla, https://polyhaven.com/a/drawer_cabinet
+    modern_wooden_cabinet.glb: Patrik Pangerl, https://polyhaven.com/a/modern_wooden_cabinet
+    modern_ceiling_lamp_01.glb: James Ray Cock, https://polyhaven.com/a/modern_ceiling_lamp_01
+  gun_m4.glb, m4_*.jpg: opengameart.org/content/m4a1-assault-rifle
+  gun_ak.glb, ak_*.jpg, ammo_*.jpg: Loafbrr, opengameart.org/content/ak
+  cars.json: opengameart.org/content/low-poly-car-3d
+They were made smaller or recoloured for the game. Flags, unit patches and name tapes on the uniforms were painted over.
+The monitors, keyboard, server rack, office chair, office sofa, meeting table and the white planter are built in props.js for this game.
+
+Voices of the radio lines (assets/voice)
+Russian, Captain Hale: Larynx voice "nikolaev" (GlowTTS), by Michael Hansen / Rhasspy, https://github.com/rhasspy/larynx (release 2021-03-28). Trained on The M-AILABS Speech Dataset, (c) 2017-2019 the original creators @ M-AILABS; licence allows use and redistribution in any form, including commercial: https://github.com/rhasspy/larynx/blob/master/licenses/m-ailabs.txt
+Russian, Mira: Larynx voice "hajdurova" (GlowTTS), same source, dataset and licence.
+Russian vocoder: HiFi-GAN "universal", (c) 2020 Jungil Kong, MIT, https://github.com/jik876/hifi-gan ; trained on LibriTTS (CC BY 4.0), VCTK (CC BY 4.0) and LJSpeech (public domain).
+English, Captain Hale and Mira: Piper voice "en_US-libritts-high" (speakers 90 and 192), https://github.com/rhasspy/piper ; trained from scratch on LibriTTS, CC BY 4.0, https://www.openslr.org/60/ (H. Zen et al.). Generated with sherpa-onnx (Apache 2.0), https://github.com/k2-fsa/sherpa-onnx
+All lines are computer-generated speech, changed afterwards (pitch, radio effect). CC BY 4.0: https://creativecommons.org/licenses/by/4.0/

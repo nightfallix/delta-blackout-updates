@@ -1,0 +1,286 @@
+{
+ "ru": {
+  "day": {
+   "f": "ru_day.mp3",
+   "s": 5.3,
+   "who": "cap"
+  },
+  "go": {
+   "f": "ru_go.mp3",
+   "s": 5.36,
+   "who": "cap"
+  },
+  "loud": {
+   "f": "ru_loud.mp3",
+   "s": 6.36,
+   "who": "cap"
+  },
+  "mid": {
+   "f": "ru_mid.mp3",
+   "s": 3.46,
+   "who": "ops"
+  },
+  "all": {
+   "f": "ru_all.mp3",
+   "s": 2.47,
+   "who": "cap"
+  },
+  "call": {
+   "f": "ru_call.mp3",
+   "s": 4.15,
+   "who": "ops"
+  },
+  "cover": {
+   "f": "ru_cover.mp3",
+   "s": 3.15,
+   "who": "cap"
+  },
+  "civ": {
+   "f": "ru_civ.mp3",
+   "s": 3.57,
+   "who": "cap"
+  },
+  "land": {
+   "f": "ru_land.mp3",
+   "s": 4.7,
+   "who": "ops"
+  },
+  "wave": {
+   "f": "ru_wave.mp3",
+   "s": 2.65,
+   "who": "ops"
+  },
+  "hurt": {
+   "f": "ru_hurt.mp3",
+   "s": 4.28,
+   "who": "cap"
+  },
+  "talk1": {
+   "f": "ru_talk1.mp3",
+   "s": 10.61,
+   "who": "cap"
+  },
+  "talk2": {
+   "f": "ru_talk2.mp3",
+   "s": 9.29,
+   "who": "cap"
+  },
+  "f47_go": {
+   "f": "ru_f47_go.mp3",
+   "s": 7.13,
+   "who": "cap"
+  },
+  "f47_loud": {
+   "f": "ru_f47_loud.mp3",
+   "s": 7.15,
+   "who": "ops"
+  },
+  "f47_mid": {
+   "f": "ru_f47_mid.mp3",
+   "s": 4.09,
+   "who": "ops"
+  },
+  "f47_all": {
+   "f": "ru_f47_all.mp3",
+   "s": 2.68,
+   "who": "cap"
+  },
+  "f47_defused": {
+   "f": "ru_f47_defused.mp3",
+   "s": 3.88,
+   "who": "ops"
+  },
+  "f47_hold": {
+   "f": "ru_f47_hold.mp3",
+   "s": 6.12,
+   "who": "cap"
+  },
+  "f47_heli": {
+   "f": "ru_f47_heli.mp3",
+   "s": 4.55,
+   "who": "ops"
+  },
+  "f47_end": {
+   "f": "ru_f47_end.mp3",
+   "s": 5.59,
+   "who": "cap"
+  },
+  "shop_go": {
+   "f": "ru_go.mp3",
+   "s": 5.36,
+   "who": "cap"
+  },
+  "shop_loud": {
+   "f": "ru_loud.mp3",
+   "s": 6.36,
+   "who": "cap"
+  },
+  "shop_mid": {
+   "f": "ru_mid.mp3",
+   "s": 3.46,
+   "who": "ops"
+  },
+  "shop_all": {
+   "f": "ru_all.mp3",
+   "s": 2.47,
+   "who": "cap"
+  },
+  "defused": {
+   "f": "ru_f47_defused.mp3",
+   "s": 3.88,
+   "who": "ops"
+  },
+  "hold": {
+   "f": "ru_f47_hold.mp3",
+   "s": 6.12,
+   "who": "cap"
+  },
+  "heli": {
+   "f": "ru_f47_heli.mp3",
+   "s": 4.55,
+   "who": "ops"
+  }
+ },
+ "en": {
+  "day": {
+   "f": "en_day.mp3",
+   "s": 4.62,
+   "who": "cap"
+  },
+  "go": {
+   "f": "en_go.mp3",
+   "s": 3.84,
+   "who": "cap"
+  },
+  "loud": {
+   "f": "en_loud.mp3",
+   "s": 3.31,
+   "who": "cap"
+  },
+  "mid": {
+   "f": "en_mid.mp3",
+   "s": 3.09,
+   "who": "ops"
+  },
+  "all": {
+   "f": "en_all.mp3",
+   "s": 2.48,
+   "who": "cap"
+  },
+  "call": {
+   "f": "en_call.mp3",
+   "s": 2.78,
+   "who": "ops"
+  },
+  "cover": {
+   "f": "en_cover.mp3",
+   "s": 2.76,
+   "who": "cap"
+  },
+  "civ": {
+   "f": "en_civ.mp3",
+   "s": 2.55,
+   "who": "cap"
+  },
+  "land": {
+   "f": "en_land.mp3",
+   "s": 3.73,
+   "who": "ops"
+  },
+  "wave": {
+   "f": "en_wave.mp3",
+   "s": 1.99,
+   "who": "ops"
+  },
+  "hurt": {
+   "f": "en_hurt.mp3",
+   "s": 3.88,
+   "who": "cap"
+  },
+  "talk1": {
+   "f": "en_talk1.mp3",
+   "s": 7.12,
+   "who": "cap"
+  },
+  "talk2": {
+   "f": "en_talk2.mp3",
+   "s": 5.17,
+   "who": "cap"
+  },
+  "f47_go": {
+   "f": "en_f47_go.mp3",
+   "s": 4.82,
+   "who": "cap"
+  },
+  "f47_loud": {
+   "f": "en_f47_loud.mp3",
+   "s": 5.8,
+   "who": "ops"
+  },
+  "f47_mid": {
+   "f": "en_f47_mid.mp3",
+   "s": 2.89,
+   "who": "ops"
+  },
+  "f47_all": {
+   "f": "en_f47_all.mp3",
+   "s": 2.75,
+   "who": "cap"
+  },
+  "f47_defused": {
+   "f": "en_f47_defused.mp3",
+   "s": 2.45,
+   "who": "ops"
+  },
+  "f47_hold": {
+   "f": "en_f47_hold.mp3",
+   "s": 4.35,
+   "who": "cap"
+  },
+  "f47_heli": {
+   "f": "en_f47_heli.mp3",
+   "s": 3.52,
+   "who": "ops"
+  },
+  "f47_end": {
+   "f": "en_f47_end.mp3",
+   "s": 4.36,
+   "who": "cap"
+  },
+  "shop_go": {
+   "f": "en_go.mp3",
+   "s": 3.84,
+   "who": "cap"
+  },
+  "shop_loud": {
+   "f": "en_loud.mp3",
+   "s": 3.31,
+   "who": "cap"
+  },
+  "shop_mid": {
+   "f": "en_mid.mp3",
+   "s": 3.09,
+   "who": "ops"
+  },
+  "shop_all": {
+   "f": "en_all.mp3",
+   "s": 2.48,
+   "who": "cap"
+  },
+  "defused": {
+   "f": "en_f47_defused.mp3",
+   "s": 2.45,
+   "who": "ops"
+  },
+  "hold": {
+   "f": "en_f47_hold.mp3",
+   "s": 4.35,
+   "who": "cap"
+  },
+  "heli": {
+   "f": "en_f47_heli.mp3",
+   "s": 3.52,
+   "who": "ops"
+  }
+ }
+}
