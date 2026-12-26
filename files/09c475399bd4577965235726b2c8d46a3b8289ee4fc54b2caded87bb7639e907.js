@@ -1,6 +1,6 @@
 // Doors: open them quietly, kick them in or blow them, look under them with a camera, and go in together with the squad. The leader's game decides; friends ask it.
 const Doors = C => {
-  const { scene, cam, T, near3 } = C, V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z), $ = i => document.getElementById(i), clamp = (a, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, a)), W = 1.08, H = 2.3, CELL = 1.25;
+  const { scene, cam, T, near3 } = C, said = s => Lang.ru ? Lang.word(s) : s, V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z), $ = i => document.getElementById(i), clamp = (a, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, a)), W = 1.08, H = 2.3, CELL = 1.25;
   // Which openings have a door: cells of the map, the kind, and whether it is locked
   const PLAN = {
     shop: [[37, 13, 37, 14, 'steel', 1], [18, 8, 18, 9, 'steel'], [21, 11, 22, 11, 'wood'], [33, 11, 34, 11, 'wood']],
@@ -52,7 +52,7 @@ const Doors = C => {
   function front(reach = 1.55) { const me = C.me; let best = null, bd = reach; dir.set(-Math.sin(me.yaw), 0, -Math.cos(me.yaw)); for (const d of list) { if (d.s) continue; const a = Math.abs(across(d, me.p)), l = Math.abs(along(d, me.p)); if (a > bd || l > W + .25) continue; if ((d.up ? dir.x : dir.z) * -side(d, me.p) < .45) continue; bd = a; best = d; } return best; }
   // Standing at a door: what you can do. True: there is one
   function here(dt) {
-    const me = C.me, d = front(); $('um').textContent = ''; if (!d) return false; const k = C.keyName; $('use').hidden = false; C.useText(d.lock ? 'Locked. Hold E to pick the lock' : 'Hold E to open quietly'); $('um').textContent = `${k('KeyV')} ${T('Kick in')}   ${k('KeyY')} ${T(d.set ? 'Blow up' : 'Charge')}${d.set ? '' : ' ' + me.kit.charge}   ${k('KeyU')} ${T('Camera')}   ${k('Digit5')} ${T('Go in together')}`;
+    const me = C.me, d = front(); $('um').textContent = ''; if (!d) return false; const k = C.keyName; $('use').hidden = false; C.useText(d.lock ? 'Locked. Hold E to pick the lock' : 'Hold E to open quietly'); $('um').textContent = `${k('KeyV')} ${said('Kick in')}   ${k('KeyY')} ${said(d.set ? 'Blow up' : 'Charge')}${d.set ? '' : ' ' + me.kit.charge}   ${k('KeyU')} ${said('Camera')}   ${k('Digit5')} ${said('Go in together')}`;
     me.use = C.keys.has('KeyE') ? me.use + dt / (d.lock ? 2.8 : .55) : 0; $('use').lastElementChild.style.width = me.use * 100 + '%'; if (me.use >= 1) { me.use = 0; ask(d, 'open'); } return true;
   }
   function kick() { const d = front(1.3), me = C.me; if (!d || me.down || me.hitCool > 0 || me.swap > 0 || me.heal > 0) return false; me.hitCool = .7; me.punch = .7; me.kickX += .03; ask(d, 'kick'); return true; }
@@ -67,7 +67,7 @@ const Doors = C => {
     const me = C.me, o = me.peep; if (!o) return false; const K = C.keys; o.t += dt; if (o.d.s || me.last < .1 && o.t > .2 || o.t > .3 && ['KeyW', 'KeyA', 'KeyS', 'KeyD', 'KeyE', 'KeyV'].some(k => K.has(k))) { off(); return false; }
     const L = C.look; o.yaw = clamp(o.yaw - L.x * .0022 * C.opt.sens, -1.15, 1.15); o.pitch = clamp(o.pitch - L.y * (C.opt.invert ? -1 : 1) * .0022 * C.opt.sens, -.1, .75); L.x = L.y = 0; const d = o.d, base = d.up ? o.s > 0 ? -Math.PI / 2 : Math.PI / 2 : o.s > 0 ? Math.PI : 0;
     cam.position.set(d.x + (d.up ? o.s * .2 : 0), .075, d.z + (d.up ? 0 : o.s * .2)); cam.rotation.set(o.pitch, base + o.yaw, 0); if (cam.fov !== 96) { cam.fov = 96; cam.updateProjectionMatrix(); } cam.updateMatrixWorld();
-    if ((o.see = (o.see || 0) - dt) <= 0) { o.see = .25; cam.matrixWorldInverse.copy(cam.matrixWorld).invert(); let n = 0; for (const z of C.foes) { if (z.dead || z.yield || across(d, z.p) * o.s < 0 || z.p.distanceTo(cam.position) > 22) continue; p0.set(z.p.x, 1, z.p.z).project(cam); if (p0.z < 1 && Math.abs(p0.x) < .9 && Math.abs(p0.y) < 1 && World.sees(cam.position, V(z.p.x, 1, z.p.z))) { z.spot = 10; n++; } } $('peepn').textContent = `${T('Gunmen seen')}: ${n}`; } return true;
+    if ((o.see = (o.see || 0) - dt) <= 0) { o.see = .25; cam.matrixWorldInverse.copy(cam.matrixWorld).invert(); let n = 0; for (const z of C.foes) { if (z.dead || z.yield || across(d, z.p) * o.s < 0 || z.p.distanceTo(cam.position) > 22) continue; p0.set(z.p.x, 1, z.p.z).project(cam); if (p0.z < 1 && Math.abs(p0.x) < .9 && Math.abs(p0.y) < 1 && World.sees(cam.position, V(z.p.x, 1, z.p.z))) { z.spot = 10; n++; } } $('peepn').textContent = `${said('Gunmen seen')}: ${n}`; } return true;
   }
 
   // ---------- In together ----------
@@ -76,7 +76,7 @@ const Doors = C => {
     const me = C.me; if (me.down) return; if (plan && plan.t === null && !plan.d.s) return go(plan.d.i); dir.set(0, 0, -1).applyQuaternion(cam.quaternion); const r = World.ray(cam.position, dir, 18); let d = r.hit?.door || front(3); if (!d) { let bd = 5; for (const q of list) if (!q.s) { const l = Math.hypot(q.x - me.p.x, q.z - me.p.z); if (l < bd && World.sees(cam.position, mid(q).add(V(d?.up ? 0 : 0, 0, 0)).lerp(cam.position, .12))) { bd = l; d = q; } } } if (!d) return C.say('Look at a closed door', '', 1.6);
     const s = side(d, me.p); if (Net.guest) Net.send({ t: 'stack', i: d.i, s, g: 0 }); else { gather(d, s, me.p); if (Net.on) Net.send({ t: 'stack', i: d.i, s, g: 0 }); }
   }
-  function gather(d, s) { plan = { d, s, t: null, live: 45 }; Sfx.play('radio', { vol: .5 }); C.mark('door', 'Go in together', mid(d, 1.5), '#ffcf6b'); C.say('Everyone to the door', `${C.keyName('Digit5')}: ${T('go in')}`, 2.6); if (!Net.guest) C.stack(d, s, W); }
+  function gather(d, s) { plan = { d, s, t: null, live: 45 }; Sfx.play('radio', { vol: .5 }); C.mark('door', 'Go in together', mid(d, 1.5), '#ffcf6b'); C.say('Everyone to the door', `${C.keyName('Digit5')}: ${said('go in')}`, 2.6); if (!Net.guest) C.stack(d, s, W); }
   function go(i) { if (Net.guest) return Net.send({ t: 'stack', i, s: plan?.s || 1, g: 1 }); if (Net.on) Net.send({ t: 'stack', i, s: plan?.s || 1, g: 1 }); count(); }
   function count() { if (!plan || plan.t !== null) return; plan.t = Net.on ? 3 : .9; plan.live = 9; C.say(Net.on ? 'On three' : 'Ready', '', 1); }
   function run(dt) {

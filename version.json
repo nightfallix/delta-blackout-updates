@@ -1,5 +1,5 @@
 {
- "version": 202612261449,
+ "version": 202612261522,
  "files": {
   "assets/CREDITS.txt": "27378a6e912fe2ccf2596ca8c84cfbcc2b0e68444e11d15cec5b8db33ec7751d",
   "assets/LICENSE.txt": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352",
@@ -370,7 +370,7 @@
   "brain.js": "af1516642d7061fb313a3dc37bb5416b4259a9303cd3ef8f4b005de63915e74c",
   "cap.jpg": "0e8ac2639a557154f523df66c59e89fcc44a93f8b0c5b25a0844198546b35819",
   "city.js": "610e6fd516d162217988494fa46e9dffd288eb29e8cfde0eba1f2d5d86d8308e",
-  "doors.js": "d985b91acf7b7640afb44db51dbf10238da2fa170aaf15f8ec1da5998cd7c671",
+  "doors.js": "09c475399bd4577965235726b2c8d46a3b8289ee4fc54b2caded87bb7639e907",
   "fonts/fonts.css": "580ed22a6fcd558113b7b5d08ce398d1af01f95c94f11824046083da2cb207a4",
   "fonts/ibm-plex-sans-cyrillic-400-normal.woff2": "3a2d7de9bb3296e6793b2b239fb0a0f104622bf0296580dcb206035513fd5300",
   "fonts/ibm-plex-sans-cyrillic-500-normal.woff2": "ad01f61d35fb2505a279f17dbb5ac7e49ab02a75721ed6bb08cc2a9534e7f29a",
@@ -382,7 +382,7 @@
   "fonts/oswald-latin-600-normal.woff2": "f088cbda20c59ab66c46ed62b4d3ddab479c223e01cfc3d5ae7e2c74b68a4f47",
   "goggles.js": "b79b3696963b985a66206007b3f403db554968d80cda220762138c940ec3847b",
   "hq.js": "403ca688f450e55357287c61cf5fe00e8d098c2a9b4b7299ac0f2d8c23738071",
-  "index.html": "4ee91ec23400b277a672b3d8b550e276f5aff6c4d4da34be3ff4fef15ac1f40c",
+  "index.html": "d62553c18428a3b139331e7cdd7ee87e24be2f0f04517d87271283167536b3a3",
   "lang.js": "d2039cbd1ce58cc4800b2d4a411d3f10fba6e8e57bb88f3456b5b7ec7de20aa5",
   "looks.js": "38503fc9ec7fec9bf4c0b0bd6f797ee2fe6a8ccd7389284670539e337f41d533",
   "maps.js": "13f2d3bd29c9485d17f2153d69c2d485e66bc79a72f273d411aa0c447e18007f",
@@ -775,7 +775,7 @@
   "brain.js": 10768,
   "cap.jpg": 44499,
   "city.js": 63844,
-  "doors.js": 18304,
+  "doors.js": 18362,
   "fonts/fonts.css": 1236,
   "fonts/ibm-plex-sans-cyrillic-400-normal.woff2": 14108,
   "fonts/ibm-plex-sans-cyrillic-500-normal.woff2": 14300,
